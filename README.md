@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-AOGJ931201MTCNRH00
+AOGJ931201MTCNRH00
